@@ -9,5 +9,3 @@ Once you start the program you'll see this page.
 ![start up image](https://i2.paste.pics/CMULF.png)
 
 This is gonna be the main place where TASing is gonna take place!
-
-If you want to edit the stick angles you need to select the frames you want to edit and simply drag the joystick on the left. ALternatively you can edit the boxes above the joystick. The top joystick corresponds with the left stick on the controller, the bottom one with the top.
