@@ -20,3 +20,8 @@ When the stick input of multiple separate frames need to be selected, the `CTRL`
 > Tip: This technique can also be combined with [Dragging](#Dragging), by holding `CTRL` the whole time during the additional drags, and [SHIFT-Clicking](#SHIFT-clicking) by holding `SHIFT` and `CTRL` at once! Using these techniques, de-selecting a range of frames is also possible.
 
 ![Add image here]()
+
+### Arrow-keys
+Smaller modifications to the selection can be done using the arrow keys. First, click on any frame to focus the PianoRoll. Using arrow up/down, the frame  above or below the currently selected key can be selected instead. By pressing `SHIFT` while going up/down, multiple frames can be selected. Finally, by pressing the `CTRL` key during navigation the selector head (black rectangular border) can be detached from the selection.
+
+![Add image here]()
