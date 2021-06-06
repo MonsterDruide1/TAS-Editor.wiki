@@ -1,4 +1,4 @@
-To edit stick inputs and angles, you first need to [select the frames](MISSING) you want to edit in the PianoRoll. After that, the sticks can be dragged on the SideJoystickPanel, which can be found on the right side by default. The upper JoystickPanel corresponds to the left Joystick, the lower one edits the right Joystick. The panel can also be relocated to the left side using the [settings](MISSING).
+To edit stick inputs and angles, you first need to [select the frames](Selecting-frames) you want to edit in the PianoRoll. After that, the sticks can be dragged on the SideJoystickPanel, which can be found on the right side by default. The upper JoystickPanel corresponds to the left Joystick, the lower one edits the right Joystick. The panel can also be relocated to the left side using the [settings](MISSING).
 
 The actual stick data can be modified in multiple ways.
 1. The easiest way is to just click and drag on the image displaying the current location of the joystick. The red dot shows the current selected coordinates.
