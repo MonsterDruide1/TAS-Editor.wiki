@@ -6,6 +6,6 @@ To run the program you need java 16 or up, to be found [here](https://www.oracle
 
 Once you start the program you'll see this page. 
 
-![start up image](https://i2.paste.pics/CMULF.png)
+![start up image](images/MainWindow.png)
 
 This is gonna be the main place where TASing is gonna take place!
