@@ -1,5 +1,7 @@
 The most used action during the creation of a TAS is selecting frames to edit, so it's important to know all possibilities here to not waste too much time selecting frames "the wrong way".
 
+Deselecting all frames can be done by clicking below the range of frames, or by [CTRL-clicking](#CTRL-clicking) all selected frames (to deselect them).
+
 ### Clicking
 The most basic way to select a single frame: Just clicking on it will select it. Like with all other methods, make sure to click on the frame number or any stick position so no buttons will be accidentally added or removed.
 
