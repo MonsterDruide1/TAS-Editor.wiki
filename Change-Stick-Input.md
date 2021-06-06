@@ -5,5 +5,4 @@ The actual stick data can be modified in multiple ways.
 2. It is also possible to directly modify the coordinates of the stick by entering them in the X and Y input fields.
 3. By using polar coordinates, entering the angle and radius of the stick is also possible. The angle is stored in degrees-form, so the proper range is 0-360, where 0°/360° means right and 90° translates to up.
 
-
-
+![Example of StickInput usage](https://user-images.githubusercontent.com/26349348/120919635-f0236400-c6ba-11eb-93a7-f4c2dbf474e2.gif)
